@@ -1,0 +1,24 @@
+ecommerce-docker-project/
+│
+├── docker-compose.yml
+│
+├── frontend/
+│   ├── Dockerfile
+│   └── index.html
+│
+├── backend/
+│   ├── Dockerfile
+│   ├── server.js
+│   └── package.json
+│
+├── auth-service/
+│   ├── Dockerfile
+│   ├── server.js
+│   └── package.json
+│
+├── product-service/
+│   ├── Dockerfile
+│   ├── server.js
+│   └── package.json
+│
+└── db (Postgres container - no code needed)
